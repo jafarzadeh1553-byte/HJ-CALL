@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HJ CALL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>HJ <span>CALL</span></h1>
+        <div id="status">OFFLINE</div>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>VOICE CONNECTION</h2>
+
+            <input
+                id="roomCode"
+                type="text"
+                placeholder="ENTER ROOM CODE"
+                maxlength="30"
+            >
+
+            <button id="createRoom">CREATE ROOM</button>
+            <button id="joinRoom">JOIN ROOM</button>
+
+            <p id="message">Ready to connect.</p>
+        </section>
+
+        <section id="call">
+            <h2>CALL SESSION</h2>
+
+            <div id="roomInfo"></div>
+            <div id="callStatus">WAITING...</div>
+
+            <div class="controls">
+                <button id="micButton">MIC ON</button>
+                <button id="hangupButton">END CALL</button>
+            </div>
+
+            <audio id="remoteAudio" autoplay></audio>
+        </section>
+    </main>
+
+    <footer>
+        HJ CALL SYSTEM
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
